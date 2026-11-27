@@ -47,6 +47,11 @@ def main():
         wav = Path(td) / 'v.wav'; to_wav(a.voice, wav)
         use_cpp = (ENV.get('whisper') == 'whisper.cpp') or (not ENV and shutil.which('whisper-cli'))
         words = whisper_cpp(wav, 'auto' if a.lang == 'auto' else a.lang, td) if use_cpp else faster(wav, a.lang)
+    # whisper's last word in a window can stretch to the 30 s window end: clamp to the audio length / 1.2 s
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(a.voice)],
+                               capture_output=True, text=True).stdout.strip() or 0)
+    words = [(s, min(e, dur) if dur else e, w) for s, e, w in words]
+    words = [(s, (s + 1.2 if e - s > 3 else e), w) for s, e, w in words]
     with open(o / 'words.tsv', 'w', encoding='utf-8') as f:
         for s, e, w in words:
             f.write(f'{s:.2f}\t{e:.2f}\t{w}\n')
