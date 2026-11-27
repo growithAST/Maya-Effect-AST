@@ -8,7 +8,7 @@
 Copies the skill folder (Windows) or links it (macOS/Linux, so `git pull` updates every tool) into:
   claude       ~/.claude/skills/maya-effects-reels
   gemini       ~/.gemini/skills/maya-effects-reels
-  antigravity  ~/.gemini/antigravity/skills/maya-effects-reels
+  antigravity  ~/.gemini/config/skills/maya-effects-reels   (where Antigravity keeps skills next to its mcp_config.json)
 If your version of a tool reads skills from another folder, use --to with that folder.
 Then run the setup check:  python scripts/mreel.py setup
 """
@@ -19,7 +19,7 @@ SRC = Path(__file__).resolve().parent
 NAME = 'maya-effects-reels'
 HOME = Path.home()
 TARGETS = {'claude': HOME / '.claude' / 'skills', 'gemini': HOME / '.gemini' / 'skills',
-           'antigravity': HOME / '.gemini' / 'antigravity' / 'skills'}
+           'antigravity': HOME / '.gemini' / 'config' / 'skills'}
 
 
 def place(parent):
