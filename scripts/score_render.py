@@ -28,7 +28,7 @@ def hex2rgb(h):
     return np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], float)
 
 
-def frames_from(src, n=8):
+def frames_from(src, n=16):
     p = Path(src)
     if p.is_dir():
         fs = sorted(p.glob('*.png'))
@@ -121,8 +121,10 @@ def main():
            grade('caption centre y px', med('cap_cy'), *R['cap_cy'], 120) if frames and frames[0][1].shape[0] > frames[0][1].shape[1] else dict(check='caption centre y (9:16 only)', value=None, result='SKIP'),
            grade('outline width p90 px', med('stroke_p90'), *R['stroke_p90'], 1.0),
            grade('pin radius px (info: Hough also hits ear discs)', med('pin_r'), *R['pin_r'], 99)]
-    cw = next((m['c_white'] for m in M if m.get('c_white')), None); cc = next((m['c_cyan'] for m in M if m.get('c_cyan')), None)
-    cg = next((m['c_grey'] for m in M if m.get('c_grey')), None)
+    def mcol(k):   # median colour over all frames that show that word state (fades and joins are outliers)
+        cs = [m[k] for m in M if m.get(k)]
+        return [float(np.median([c[i] for c in cs])) for i in range(3)] if cs else None
+    cw, cc, cg = mcol('c_white'), mcol('c_cyan'), mcol('c_grey')
     res += [colour_check('caption past (white)', cw, R['cap_white']), colour_check('caption active (cyan)', cc, R['cap_cyan']),
             colour_check('caption upcoming (grey)', cg, R['cap_grey'])]
     if Path(a.src).is_file():
@@ -139,7 +141,7 @@ def main():
         if 'Summary:' in ch:
             tail = ch[ch.rfind('Summary:'):]
             li = float(re.search(r'I:\s+(-?[\d.]+)', tail).group(1)); pk = float(re.search(r'Peak:\s+(-?[\d.]+)', tail).group(1))
-            res += [grade('loudness LUFS', li, -15.0, -13.0, 1.0), grade('true peak dBFS', pk, -2.0, -0.2, 0.5)]
+            res += [grade('loudness LUFS', li, -15.0, -13.0, 1.0), grade('true peak dBFS (ours -1 target, refs -0.3)', pk, -6.0, -0.5, 0.5)]
     sheet = side_by_side(frames, a.refs, out / 'round_ours_vs_ref.png') if a.refs and Path(a.refs).is_dir() else None
     score = sum(1 for r in res if r['result'] == 'PASS') / max(1, sum(1 for r in res if r['result'] != 'SKIP'))
     J = dict(source=a.src, frames=len(frames), pass_share=round(score, 3), checks=res, sheet=sheet)
