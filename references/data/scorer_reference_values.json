@@ -1,0 +1,50 @@
+{
+ "source": "20 reference Shorts measured 2026-11-27 (06 excluded: paper-map outlier); ranges = p10..p90 of per-video values unless noted",
+ "L_mean": [
+  23.22,
+  32.7
+ ],
+ "sat_mean": [
+  0.333,
+  0.463
+ ],
+ "corner_to_centre": [
+  0.22,
+  0.288
+ ],
+ "glow_y": [
+  907.2,
+  1232.8
+ ],
+ "cap_px": [
+  33,
+  39
+ ],
+ "cap_cy": [
+  297.9,
+  1439.0
+ ],
+ "stroke_p90": [
+  4.649,
+  5.73
+ ],
+ "pin_r": [
+  4,
+  7
+ ],
+ "cap_white": "#FAFBFB",
+ "cap_cyan": "#A0F4E1",
+ "cap_grey": "#A3A09C",
+ "change_events_per_min": [
+  12.454,
+  30.958
+ ],
+ "max_gap_s": [
+  5.21,
+  15.402
+ ],
+ "still_share": [
+  0.0,
+  0.062
+ ]
+}

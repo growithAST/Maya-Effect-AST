@@ -1,0 +1,45 @@
+video,i,t,detector_kind,eye_label,frames,note
+01,74,2.47,hard,hard_cut,1,scene change
+01,138,4.60,hard,hard_cut,1,scene change
+01,191,6.37,pull_v,camera_move,46,tilt inside shot (no join)
+01,227,7.57,hard,hard_cut,1,scene change
+01,298,9.93,dissolve,dissolve,15,scene change
+01,348,11.60,pull_v,camera_move,38,pan inside shot
+01,371,12.37,hard,hard_cut,1,cut to close-up
+01,460,15.33,dissolve,dissolve,8,scene change
+01,528,17.60,pull_h,object_move,29,horse crosses frame (no join)
+01,542,18.07,hard,hard_cut,1,scene change
+01,613,20.43,pull_v,camera_move,10,
+01,618,20.60,hard,hard_cut,1,scene change
+01,672,22.40,dissolve,dissolve,18,scene change
+01,754,25.13,dissolve,dissolve,8,scene change
+01,882,29.40,hard,slit_reveal,35,cut to black stage; light slit widens to new scene (29.4-30.6 s)
+01,893,29.77,hard,slit_reveal,0,part of slit
+01,897,29.90,dissolve,slit_reveal,0,part of slit
+01,917,30.57,pull_v,camera_move,35,pull-back after slit
+01,967,32.23,pull_v,camera_move,44,
+01,998,33.27,dissolve,element_dissolve,8,prop fades in place
+01,1084,36.13,dissolve,dissolve,16,scene change
+01,1175,39.17,hard,hard_cut,1,scene change
+01,1269,42.30,hard,hard_cut,1,scene change
+01,1345,44.83,dissolve,dissolve,12,scene change
+14,114,3.80,dissolve,element_dissolve,12,caption + prop swap
+14,325,10.83,dissolve,dissolve,12,scene change
+14,413,13.77,hard,hard_cut,1,scene change
+14,484,16.13,dissolve,element_dissolve,8,figure fades in
+14,570,19.00,hard,element_pop,1,element swap same set
+14,660,22.00,hard,hard_cut,1,scene change
+14,807,26.90,dissolve,element_dissolve,18,figure fades out
+14,893,29.77,hard,hard_cut,1,scene change
+14,921,30.70,hard,slit_reveal,30,cut to black + slit
+14,930,31.00,hard,slit_reveal,0,part of slit
+14,934,31.13,dissolve,slit_reveal,0,part of slit
+14,1040,34.67,dissolve,element_dissolve,8,figure appears
+14,1120,37.33,dissolve,dissolve,8,scene change
+14,1218,40.60,hard,element_pop,1,figures pop in same set
+14,1480,49.33,dissolve,silhouette_morph,13,black silhouettes dissolve into coloured puppets
+14,1542,51.40,hard,element_pop,1,pose swap
+14,1599,53.30,hard,element_pop,1,pose swap
+14,1834,61.13,dissolve,dissolve,12,scene change
+14,1890,63.00,hard,hard_cut,1,punch-in cut
+14,1989,66.30,dissolve,dissolve,8,scene change

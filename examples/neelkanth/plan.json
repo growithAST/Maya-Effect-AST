@@ -1,0 +1,711 @@
+{
+ "voice": "assets/audio/voice.wav",
+ "words_tsv": "work/words.tsv",
+ "duration": 23.2,
+ "outro": true,
+ "cards": [
+  {
+   "text": "Why is Shiva's throat blue?",
+   "w": [
+    0,
+    6
+   ],
+   "keys": [
+    "blue?"
+   ]
+  },
+  {
+   "text": "At the churning of the ocean,",
+   "w": [
+    6,
+    9
+   ]
+  },
+  {
+   "text": "gods and demons sought nectar.",
+   "w": [
+    9,
+    16
+   ],
+   "keys": [
+    "nectar."
+   ]
+  },
+  {
+   "text": "But first came the poison,",
+   "w": [
+    16,
+    23
+   ],
+   "keys": [
+    "poison,"
+   ]
+  },
+  {
+   "text": "and all creation burned.",
+   "w": [
+    23,
+    27
+   ]
+  },
+  {
+   "text": "Then Shiva drank it.",
+   "w": [
+    27,
+    34
+   ],
+   "keys": [
+    "Shiva"
+   ]
+  },
+  {
+   "text": "Parvati held his throat,",
+   "w": [
+    34,
+    40
+   ],
+   "keys": [
+    "Parvati"
+   ]
+  },
+  {
+   "text": "and the poison stopped there.",
+   "w": [
+    40,
+    45
+   ]
+  },
+  {
+   "text": "So he became Neelkanth.",
+   "from": 16.2,
+   "to": 17.9,
+   "keys": [
+    "Neelkanth."
+   ]
+  },
+  {
+   "text": "Subscribe for more stories",
+   "from": 18.3,
+   "to": 21.6,
+   "y": 300
+  }
+ ],
+ "shots": [
+  {
+   "card": 0,
+   "sky": "night",
+   "floorY": 1620,
+   "capY": 300,
+   "glowY": 1050,
+   "items": [
+    {
+     "type": "mountain",
+     "x": 560,
+     "y": 1450,
+     "scale": 1.3,
+     "z": 0,
+     "noShadow": true,
+     "bob": 0
+    },
+    {
+     "type": "moon",
+     "x": 820,
+     "y": 260,
+     "hang": true,
+     "z": 1
+    },
+    {
+     "type": "star",
+     "x": 230,
+     "y": 420,
+     "hang": true,
+     "scale": 1.2,
+     "z": 1,
+     "seed": 1
+    },
+    {
+     "type": "star",
+     "x": 380,
+     "y": 250,
+     "hang": true,
+     "z": 1,
+     "seed": 2
+    },
+    {
+     "type": "puppet",
+     "x": 540,
+     "y": 1640,
+     "scale": 1.25,
+     "z": 3,
+     "seed": 4,
+     "params": {
+      "skin": "#86A9C9",
+      "cloth": "#D9A63A",
+      "crown": "jata",
+      "moon": true,
+      "sash": "#EDE6D2",
+      "band": "#E3C356"
+     },
+     "anim": [
+      {
+       "t": 0,
+       "shF": 30,
+       "elF": -50
+      },
+      {
+       "t": 1.4,
+       "shF": -40,
+       "elF": -70
+      }
+     ]
+    },
+    {
+     "type": "trishul",
+     "x": 330,
+     "y": 1150,
+     "scale": 1.0,
+     "z": 2,
+     "rot": -4
+    },
+    {
+     "type": "tree",
+     "x": 110,
+     "y": 1640,
+     "scale": 0.9,
+     "z": 2,
+     "seed": 3
+    },
+    {
+     "type": "tree",
+     "x": 980,
+     "y": 1660,
+     "scale": 1.0,
+     "z": 2,
+     "seed": 5,
+     "params": {
+      "color": "#4E6E52"
+     }
+    },
+    {
+     "type": "star",
+     "x": 600,
+     "y": 180,
+     "hang": true,
+     "z": 1,
+     "seed": 6
+    },
+    {
+     "type": "star",
+     "x": 960,
+     "y": 520,
+     "hang": true,
+     "scale": 0.8,
+     "z": 1,
+     "seed": 7
+    },
+    {
+     "type": "diya",
+     "x": 250,
+     "y": 1600,
+     "z": 5,
+     "seed": 2
+    }
+   ]
+  },
+  {
+   "card": 1,
+   "sky": "sea",
+   "in": "dissolve",
+   "floorY": 1700,
+   "capY": 300,
+   "items": [
+    {
+     "type": "mountain",
+     "x": 540,
+     "y": 1330,
+     "scale": 0.9,
+     "z": 0,
+     "params": {
+      "color": "#A9A08A"
+     },
+     "bob": 0
+    },
+    {
+     "type": "naga",
+     "x": 540,
+     "y": 1500,
+     "scale": 0.9,
+     "z": 1,
+     "params": {
+      "color": "#5E8E74",
+      "heads": 7
+     }
+    },
+    {
+     "type": "cloud",
+     "x": 260,
+     "y": 260,
+     "hang": true,
+     "strings": [
+      -80,
+      80
+     ],
+     "z": 1,
+     "seed": 5
+    },
+    {
+     "type": "puppet",
+     "x": 220,
+     "y": 1640,
+     "scale": 0.95,
+     "z": 3,
+     "seed": 6,
+     "in": 2.4,
+     "enter": "rise",
+     "params": {
+      "skin": "#E6DCC4",
+      "cloth": "#C98A2E",
+      "crown": "mukut"
+     },
+     "anim": [
+      {
+       "t": 2.6,
+       "shF": -80,
+       "elF": -20
+      },
+      {
+       "t": 4.5,
+       "shF": -60,
+       "elF": -40
+      }
+     ]
+    },
+    {
+     "type": "puppet",
+     "x": 860,
+     "y": 1640,
+     "scale": 0.95,
+     "flip": true,
+     "z": 3,
+     "seed": 7,
+     "in": 2.8,
+     "enter": "rise",
+     "params": {
+      "skin": "#6E5A7E",
+      "cloth": "#8E2E24",
+      "crown": "mukut",
+      "feather": true,
+      "beard": true
+     },
+     "anim": [
+      {
+       "t": 3.0,
+       "shF": -80,
+       "elF": -20
+      },
+      {
+       "t": 5.0,
+       "shF": -60,
+       "elF": -40
+      }
+     ]
+    },
+    {
+     "type": "waves",
+     "x": 540,
+     "y": 1560,
+     "z": 4,
+     "noShadow": true,
+     "bob": 0
+    },
+    {
+     "type": "cloud",
+     "x": 840,
+     "y": 330,
+     "hang": true,
+     "strings": [
+      -80,
+      80
+     ],
+     "z": 1,
+     "seed": 8
+    },
+    {
+     "type": "sun",
+     "x": 900,
+     "y": 180,
+     "hang": true,
+     "scale": 0.7,
+     "z": 1
+    }
+   ]
+  },
+  {
+   "card": 3,
+   "sky": "ember",
+   "in": "cut",
+   "floorY": 1700,
+   "capY": 320,
+   "glowY": 1300,
+   "glowColor": "#FF9A50",
+   "items": [
+    {
+     "type": "cloud",
+     "x": 540,
+     "y": 560,
+     "hang": true,
+     "scale": 1.2,
+     "strings": [
+      -80,
+      80
+     ],
+     "z": 1,
+     "params": {
+      "color": "#2E2A2A"
+     }
+    },
+    {
+     "type": "fire",
+     "x": 300,
+     "y": 1600,
+     "scale": 1.4,
+     "z": 2,
+     "in": 5.9,
+     "fadeIn": 0.4
+    },
+    {
+     "type": "fire",
+     "x": 760,
+     "y": 1620,
+     "scale": 1.7,
+     "z": 2,
+     "in": 7.6,
+     "fadeIn": 0.4
+    },
+    {
+     "type": "waves",
+     "x": 540,
+     "y": 1640,
+     "z": 3,
+     "params": {
+      "color": "#3E3A32"
+     },
+     "noShadow": true,
+     "bob": 0
+    },
+    {
+     "type": "palace",
+     "x": 540,
+     "y": 1560,
+     "scale": 0.9,
+     "z": 0,
+     "params": {
+      "color": "#3A2A3A",
+      "towers": 5
+     },
+     "bob": 0
+    },
+    {
+     "type": "fire",
+     "x": 540,
+     "y": 1650,
+     "scale": 1.2,
+     "z": 3,
+     "in": 8.6
+    },
+    {
+     "type": "cloud",
+     "x": 180,
+     "y": 620,
+     "hang": true,
+     "z": 1,
+     "params": {
+      "color": "#2E2A2A"
+     },
+     "seed": 4
+    },
+    {
+     "type": "cloud",
+     "x": 900,
+     "y": 560,
+     "hang": true,
+     "z": 1,
+     "params": {
+      "color": "#2E2A2A"
+     },
+     "seed": 6
+    }
+   ]
+  },
+  {
+   "card": 5,
+   "sky": "night",
+   "in": "slit",
+   "floorY": 1640,
+   "capY": 470,
+   "glowY": 1000,
+   "items": [
+    {
+     "type": "moon",
+     "x": 260,
+     "y": 300,
+     "hang": true,
+     "z": 1
+    },
+    {
+     "type": "puppet",
+     "x": 520,
+     "y": 1660,
+     "scale": 1.35,
+     "z": 3,
+     "seed": 4,
+     "params": {
+      "skin": "#86A9C9",
+      "cloth": "#D9A63A",
+      "crown": "jata",
+      "moon": true,
+      "sash": "#EDE6D2"
+     },
+     "anim": [
+      {
+       "t": 10.0,
+       "shF": 10,
+       "elF": -20
+      },
+      {
+       "t": 10.8,
+       "shF": -150,
+       "elF": -70
+      },
+      {
+       "t": 11.8,
+       "shF": -150,
+       "elF": -80
+      }
+     ]
+    },
+    {
+     "type": "mountain",
+     "x": 540,
+     "y": 1520,
+     "scale": 1.4,
+     "z": 0,
+     "params": {
+      "color": "#8E96A6"
+     },
+     "bob": 0
+    },
+    {
+     "type": "star",
+     "x": 700,
+     "y": 640,
+     "hang": true,
+     "z": 1,
+     "seed": 11
+    },
+    {
+     "type": "star",
+     "x": 880,
+     "y": 420,
+     "hang": true,
+     "z": 1,
+     "seed": 12
+    },
+    {
+     "type": "trishul",
+     "x": 230,
+     "y": 1280,
+     "z": 2,
+     "rot": 6
+    }
+   ]
+  },
+  {
+   "card": 6,
+   "sky": "amber",
+   "in": "dissolve",
+   "floorY": 1600,
+   "capY": 300,
+   "items": [
+    {
+     "type": "sun",
+     "x": 860,
+     "y": 600,
+     "hang": true,
+     "scale": 0.8,
+     "z": 1
+    },
+    {
+     "type": "floorstrip",
+     "x": 540,
+     "y": 1400,
+     "z": 0,
+     "params": {
+      "color": "#6E8B4D",
+      "h": 200
+     },
+     "noShadow": true,
+     "bob": 0
+    },
+    {
+     "type": "puppet",
+     "x": 400,
+     "y": 1630,
+     "scale": 1.1,
+     "z": 3,
+     "seed": 4,
+     "params": {
+      "skin": "#86A9C9",
+      "cloth": "#D9A63A",
+      "crown": "jata",
+      "moon": true,
+      "sash": "#EDE6D2"
+     }
+    },
+    {
+     "type": "puppet",
+     "x": 760,
+     "y": 1630,
+     "scale": 1.05,
+     "flip": true,
+     "z": 4,
+     "seed": 8,
+     "params": {
+      "female": true,
+      "skin": "#E2C9A0",
+      "cloth": "#B8322A",
+      "cloth2": "#D9A63A",
+      "crown": "tiara"
+     },
+     "anim": [
+      {
+       "t": 12.0,
+       "shF": 10,
+       "elF": -10
+      },
+      {
+       "t": 12.9,
+       "shF": -95,
+       "elF": -15
+      }
+     ]
+    },
+    {
+     "type": "tree",
+     "x": 120,
+     "y": 1580,
+     "scale": 1.0,
+     "z": 1,
+     "seed": 2
+    },
+    {
+     "type": "tree",
+     "x": 990,
+     "y": 1580,
+     "scale": 0.8,
+     "z": 1,
+     "seed": 4,
+     "params": {
+      "color": "#4E6E52"
+     }
+    },
+    {
+     "type": "cloud",
+     "x": 300,
+     "y": 600,
+     "hang": true,
+     "z": 1,
+     "seed": 13
+    },
+    {
+     "type": "diya",
+     "x": 560,
+     "y": 1660,
+     "z": 5
+    }
+   ]
+  },
+  {
+   "card": 8,
+   "sky": "night",
+   "in": "cut",
+   "floorY": 1700,
+   "capY": 330,
+   "glowY": 1050,
+   "glowA": 0.45,
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     900,
+     1.08
+    ]
+   },
+   "items": [
+    {
+     "type": "star",
+     "x": 200,
+     "y": 500,
+     "hang": true,
+     "z": 1,
+     "seed": 3
+    },
+    {
+     "type": "star",
+     "x": 880,
+     "y": 420,
+     "hang": true,
+     "z": 1,
+     "seed": 9
+    },
+    {
+     "type": "puppet",
+     "x": 540,
+     "y": 1900,
+     "scale": 1.9,
+     "z": 3,
+     "seed": 4,
+     "params": {
+      "skin": "#86A9C9",
+      "cloth": "#D9A63A",
+      "crown": "jata",
+      "moon": true,
+      "sash": "#EDE6D2"
+     }
+    },
+    {
+     "type": "moon",
+     "x": 800,
+     "y": 520,
+     "hang": true,
+     "z": 1
+    },
+    {
+     "type": "star",
+     "x": 420,
+     "y": 240,
+     "hang": true,
+     "z": 1,
+     "seed": 14
+    },
+    {
+     "type": "mountain",
+     "x": 540,
+     "y": 1500,
+     "scale": 1.6,
+     "z": 0,
+     "params": {
+      "color": "#7E8696"
+     },
+     "bob": 0
+    }
+   ]
+  }
+ ],
+ "layout": "9:16",
+ "aspect": "9:16"
+}
